@@ -1,0 +1,28 @@
+{
+    "cartelera": {
+        "Spider-man": {
+            "Titulo": "Spider-man 2",
+            "Descripcion": "lorem",
+            "Autores": ["persona1","persona2","persona3"]
+        },
+
+        "Terminator": {
+            "Titulo": "Spider-man 2",
+            "Descripcion": "lorem"
+        }
+    },
+
+    "sucursales": {
+        "Sucursal1": {
+            "Direccion": "calle1",
+            "Horarios": "",
+            "Salas": ["2D","3D","4D","4D Xtreme"]
+        },
+        
+        "Sucursal2": {
+            "Direccion": "calle1",
+            "Horarios": "",
+            "Salas": ["2D","3D","4D","4D Xtreme"]
+        }
+    }
+}

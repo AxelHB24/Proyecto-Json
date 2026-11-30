@@ -1,0 +1,23 @@
+<clientes>
+
+<!--DATOS DEL USUARIO 1-->
+    <usuario1>
+        <nombre>Axel</nombre>
+        <apellido>Henderson</apellido>
+        <correo>axel.henderson@bue.edu.ar</correo>
+        <coloresFavoritos>
+            <color1>Rojo</color1>
+            <color2>Verde</color2>
+            <color3>Azul</color3>
+        </coloresFavoritos>
+
+        <coloresFavoritos2>Rojo, Verde, Azul</coloresFavoritos2>
+    </usuario1>
+    
+<!--DATOS DEL USUARIO 2-->
+    <usuario2>
+        <nombre>Érica</nombre>
+        <apellido>Gentilini</apellido>
+        <correo>erica@bue.edu.ar</correo>
+    </usuario2>
+</clientes>

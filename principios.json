@@ -1,0 +1,17 @@
+{
+    "clientes": {
+        "usuario1": {
+            "nombre":"Axel",
+            "apellido":"Henderson",
+            "correo":"axel.henderson@bue.edu.ar",
+            "coloresFavoritos": ["rojo","verde","azul"]
+        },
+
+        "usuario2": {
+            "nombre":"Érica",
+            "apellido":"Gentilini",
+            "correo":"erica@bue.edu.ar"
+        }
+    }
+}
+

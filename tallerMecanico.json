@@ -1,0 +1,41 @@
+{
+    "autos": [
+        {
+            "id":"",
+            "modelo":"",
+            "patente":"",
+            "detalles": {
+                "año": "",
+                "falla": ""
+            },
+            "repuestosNecesarios": ["Pastillas de freno", "Filtro de aceite"]
+        },
+
+        {
+            "id":"",
+            "modelo":"",
+            "patente":"",
+            "detalles": {
+                "año": "",
+                "falla": ""
+            },
+            "repuestosNecesarios": ["Pastillas de freno", "Filtro de aceite"]
+        }
+    ],
+    
+
+    "mecanicos": [
+        {
+            "id":"",
+            "nombre":"",
+            "especialidad":""
+
+        },
+        {
+            "id":"",
+            "nombre":"",
+            "especialidad":""
+
+        }
+    ]
+}
